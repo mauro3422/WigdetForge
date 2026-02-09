@@ -1,0 +1,14 @@
+{
+    "id": "stack",
+    "name": "Tech Stack",
+    "description": "3D stacked visualization of technology skills with proficiency levels.",
+    "category": "skills",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "STACK",
+        "TECH",
+        "SKILLS",
+        "3D"
+    ]
+}

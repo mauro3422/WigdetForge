@@ -1,0 +1,14 @@
+{
+    "id": "music",
+    "name": "Music Player",
+    "description": "Retro music player with vinyl record animation and audio visualizer.",
+    "category": "art",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "MUSIC",
+        "PLAYER",
+        "VINYL",
+        "VISUALIZER"
+    ]
+}

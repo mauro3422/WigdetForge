@@ -1,0 +1,13 @@
+{
+    "id": "glitch-repo",
+    "name": "Glitch Repo Card",
+    "description": "A repository card with glitch animation effects and repository statistics.",
+    "category": "stats",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "REPOSITORY",
+        "GLITCH",
+        "STATS"
+    ]
+}

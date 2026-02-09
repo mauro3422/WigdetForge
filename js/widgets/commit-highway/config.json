@@ -1,0 +1,14 @@
+{
+    "id": "commit-highway",
+    "name": "Commit Highway",
+    "description": "Driving highway visualization of weekly commit activity with moving vehicles.",
+    "category": "art",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "COMMITS",
+        "HIGHWAY",
+        "ANIMATION",
+        "ART"
+    ]
+}

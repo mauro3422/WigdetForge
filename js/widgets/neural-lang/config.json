@@ -1,0 +1,13 @@
+{
+    "id": "neural-lang",
+    "name": "Neural Language Map",
+    "description": "Neural network visualization of programming language connections and proficiency.",
+    "category": "skills",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "NEURAL",
+        "NETWORK",
+        "LANGUAGES"
+    ]
+}

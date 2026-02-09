@@ -1,0 +1,13 @@
+{
+    "id": "radar",
+    "name": "Skills Radar",
+    "description": "Interactive radar chart displaying skill distribution with sweep animation.",
+    "category": "stats",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "RADAR",
+        "SKILLS",
+        "CHART"
+    ]
+}

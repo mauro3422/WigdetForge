@@ -1,0 +1,13 @@
+{
+    "id": "holo-board",
+    "name": "Holographic Board",
+    "description": "Holographic dashboard with floating cards and iridescent effects.",
+    "category": "stats",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "HOLOGRAPHIC",
+        "DASHBOARD",
+        "IRIDESCENT"
+    ]
+}

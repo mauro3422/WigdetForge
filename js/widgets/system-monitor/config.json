@@ -1,0 +1,13 @@
+{
+    "id": "system-monitor",
+    "name": "System Monitor",
+    "description": "Real-time system metrics display with CPU history graph and resource bars.",
+    "category": "stats",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "MONITOR",
+        "SYSTEM",
+        "METRICS"
+    ]
+}

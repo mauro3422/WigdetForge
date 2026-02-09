@@ -1,0 +1,13 @@
+{
+    "id": "holo-id",
+    "name": "Holo ID Card",
+    "description": "A futuristic identity card that adapts to the user input.",
+    "category": "identity",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "NEW",
+        "IDENTITY",
+        "HOLOGRAPHIC"
+    ]
+}

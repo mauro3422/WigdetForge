@@ -1,0 +1,9 @@
+{
+    "id": "glitch",
+    "name": "Glitch Title",
+    "description": "Animated glitch text effect with RGB color separation",
+    "category": "headers",
+    "width": 400,
+    "height": 80,
+    "tags": ["TEXT", "ANIMATED", "GLITCH"]
+}

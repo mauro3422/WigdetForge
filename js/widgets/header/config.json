@@ -1,0 +1,9 @@
+{
+    "id": "header",
+    "name": "Cyber Header",
+    "description": "A bold, cyberpunk-style header with animated grid and glowing text",
+    "category": "headers",
+    "width": 800,
+    "height": 200,
+    "tags": ["HEADER", "ANIMATED", "TEXT"]
+}

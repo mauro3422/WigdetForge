@@ -1,0 +1,13 @@
+{
+    "id": "donut",
+    "name": "Language Donut Chart",
+    "description": "Circular donut chart showing language distribution with animated rotation.",
+    "category": "stats",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "CHART",
+        "LANGUAGES",
+        "DONUT"
+    ]
+}

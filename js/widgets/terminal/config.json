@@ -1,0 +1,14 @@
+{
+    "id": "terminal",
+    "name": "Terminal Window",
+    "description": "Retro terminal emulator with typing animation and authentic screen effects.",
+    "category": "art",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "TERMINAL",
+        "RETRO",
+        "TYPING",
+        "CLI"
+    ]
+}

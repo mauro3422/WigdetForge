@@ -1,0 +1,13 @@
+{
+    "id": "streak",
+    "name": "Streak Counter",
+    "description": "Displays coding streak with flame animation and contribution grid.",
+    "category": "stats",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "STREAK",
+        "CONTRIBUTIONS",
+        "FIRE"
+    ]
+}

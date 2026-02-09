@@ -1,0 +1,9 @@
+{
+    "id": "neon-hud",
+    "name": "Neon HUD",
+    "description": "Cyberpunk-style heads-up display with animated stats",
+    "category": "stats",
+    "width": 450,
+    "height": 200,
+    "tags": ["STATS", "ANIMATED", "HUD"]
+}

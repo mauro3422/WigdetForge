@@ -1,0 +1,13 @@
+{
+    "id": "orbital-skills",
+    "name": "Orbital Skills System",
+    "description": "A planetary system of dev skills orbiting a central core.",
+    "category": "skills",
+    "width": 600,
+    "height": 400,
+    "tags": [
+        "NEW",
+        "3D",
+        "ANIMATED"
+    ]
+}

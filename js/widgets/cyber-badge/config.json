@@ -1,0 +1,13 @@
+{
+    "id": "cyber-badge",
+    "name": "Cyber Badges",
+    "description": "Achievement badges displayed as hexagonal holographic medals.",
+    "category": "skills",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "BADGES",
+        "ACHIEVEMENTS",
+        "HEXAGON"
+    ]
+}

@@ -1,0 +1,13 @@
+{
+    "id": "lang-orbit",
+    "name": "Language Orbit",
+    "description": "Animated orbital display of programming languages with rotating planets.",
+    "category": "skills",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "ORBIT",
+        "LANGUAGES",
+        "ANIMATION"
+    ]
+}

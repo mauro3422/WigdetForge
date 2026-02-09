@@ -1,0 +1,14 @@
+{
+    "id": "neon-card",
+    "name": "Neon Card",
+    "description": "Cyberpunk-style card with animated neon flicker effects and glowing borders.",
+    "category": "identity",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "NEON",
+        "CARD",
+        "CYBERPUNK",
+        "GLOW"
+    ]
+}

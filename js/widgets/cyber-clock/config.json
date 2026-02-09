@@ -1,0 +1,14 @@
+{
+    "id": "cyber-clock",
+    "name": "Cyber Clock",
+    "description": "Cyberpunk-style digital clock with neon effects and analog ring.",
+    "category": "art",
+    "width": 500,
+    "height": 200,
+    "tags": [
+        "CLOCK",
+        "TIME",
+        "DIGITAL",
+        "NEON"
+    ]
+}
