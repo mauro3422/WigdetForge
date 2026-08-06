@@ -42,8 +42,8 @@ export default class SystemMonitorWidget extends Widget {
           50% { opacity: 0.8; }
         }
         @keyframes scan {
-          0% { transform: translateX(-100%); }
-          100% { transform: translateX(300%); }
+          0% { transform: translateX(-20%); }
+          100% { transform: translateX(120%); }
         }
         .blink {
           animation: monitor-pulse 1s infinite;

@@ -14,7 +14,7 @@ export default class HoloBoardWidget extends Widget {
 
         let itemsHTML = '';
         boardItems.forEach((item, i) => {
-            const x = i * 110;
+            const x = i * 105;
             const statusColor = item.status === 'warning' ? '#ffaa00' : item.status === 'success' ? '#00ff00' : t.accent;
             
             itemsHTML += `
@@ -40,8 +40,8 @@ export default class HoloBoardWidget extends Widget {
           50% { transform: translateY(-4px); }
         }
         @keyframes scan-holo {
-          0% { transform: translateY(-100%); }
-          100% { transform: translateY(400%); }
+          0% { transform: translateY(-20%); }
+          100% { transform: translateY(120%); }
         }
         .holo-item {
           animation: float 3s ease-in-out infinite;

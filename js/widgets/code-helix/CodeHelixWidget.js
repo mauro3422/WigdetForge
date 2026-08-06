@@ -31,12 +31,12 @@ export default class CodeHelixWidget extends Widget {
       <style>
         @keyframes helix-move {
           0% { transform: translateX(0) scaleX(1); opacity: 1; }
-          50% { transform: translateX(60px) scaleX(0.3); opacity: 0.6; }
+          50% { transform: translateX(30px) scaleX(0.5); opacity: 0.6; }
           100% { transform: translateX(0) scaleX(1); opacity: 1; }
         }
         @keyframes helix-move-inv {
           0% { transform: translateX(0) scaleX(1); opacity: 0.6; }
-          50% { transform: translateX(-60px) scaleX(0.3); opacity: 1; }
+          50% { transform: translateX(-30px) scaleX(0.5); opacity: 1; }
           100% { transform: translateX(0) scaleX(1); opacity: 0.6; }
         }
 

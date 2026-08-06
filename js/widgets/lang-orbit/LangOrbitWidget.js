@@ -6,7 +6,7 @@ export default class LangOrbitWidget extends Widget {
         const height = this.config.height || 200;
         const cx = 130;
         const cy = 100;
-        const orbitRadius = 55;
+        const orbitRadius = 50;
 
         const languages = [
             { name: 'JS', color: '#f1e05a', size: 22 },

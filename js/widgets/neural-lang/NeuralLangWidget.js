@@ -6,11 +6,11 @@ export default class NeuralLangWidget extends Widget {
         const height = this.config.height || 200;
         
         const languages = [
-            { name: 'Python', value: 95, x: 90, y: 75 },
+            { name: 'Python', value: 95, x: 100, y: 75 },
             { name: 'JavaScript', value: 90, x: 220, y: 55 },
-            { name: 'TypeScript', value: 85, x: 350, y: 75 },
-            { name: 'Rust', value: 75, x: 155, y: 120 },
-            { name: 'Go', value: 70, x: 285, y: 120 }
+            { name: 'TypeScript', value: 85, x: 340, y: 75 },
+            { name: 'Rust', value: 75, x: 160, y: 125 },
+            { name: 'Go', value: 70, x: 280, y: 125 }
         ];
 
         const connections = [
@@ -104,7 +104,7 @@ export default class NeuralLangWidget extends Widget {
         `;
       }).join('')}
 
-      <g transform="translate(400, 160)">
+      <g transform="translate(380, 160)">
         <text x="0" y="0" fill="${t.text}" font-family="monospace" font-size="7" opacity="0.7">◈ PROFICIENCY</text>
         <text x="0" y="12" fill="${t.accent}" font-family="monospace" font-size="7" opacity="0.7">◉ CONNECTIONS</text>
       </g>

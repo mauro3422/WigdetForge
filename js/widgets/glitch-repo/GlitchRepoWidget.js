@@ -20,7 +20,7 @@ export default class GlitchRepoWidget extends Widget {
         }
         @keyframes scanline {
           0% { transform: translateY(-100%); }
-          100% { transform: translateY(400%); }
+          100% { transform: translateY(200%); }
         }
         .glitch-card {
           animation: glitch-shift 0.5s infinite;

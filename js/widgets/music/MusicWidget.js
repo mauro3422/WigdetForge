@@ -66,16 +66,16 @@ export default class MusicWidget extends Widget {
       <rect x="10" y="10" width="480" height="180" rx="10" fill="${t.card}" stroke="${t.border}" stroke-width="1"/>
 
       <g transform="translate(70, 100)">
-        <circle cx="0" cy="0" r="48" fill="url(#vinyl-grad)" stroke="${t.accent}" stroke-width="2" class="album-art" filter="url(#music-glow)"/>
-        <circle cx="0" cy="0" r="40" fill="none" stroke="#444" stroke-width="0.5"/>
-        <circle cx="0" cy="0" r="32" fill="none" stroke="#444" stroke-width="0.5"/>
-        <circle cx="0" cy="0" r="24" fill="none" stroke="#444" stroke-width="0.5"/>
+        <circle cx="0" cy="0" r="42" fill="url(#vinyl-grad)" stroke="${t.accent}" stroke-width="2" class="album-art" filter="url(#music-glow)"/>
+        <circle cx="0" cy="0" r="35" fill="none" stroke="#444" stroke-width="0.5"/>
+        <circle cx="0" cy="0" r="28" fill="none" stroke="#444" stroke-width="0.5"/>
+        <circle cx="0" cy="0" r="21" fill="none" stroke="#444" stroke-width="0.5"/>
         
-        <circle cx="0" cy="0" r="15" fill="${t.accent}" opacity="0.8" class="album-art"/>
+        <circle cx="0" cy="0" r="13" fill="${t.accent}" opacity="0.8" class="album-art"/>
         <circle cx="0" cy="0" r="4" fill="${t.bg}"/>
         
-        <path d="M38 -38 L50 -50 L58 -42" stroke="#888" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-        <circle cx="58" cy="-42" r="4" fill="#666"/>
+        <path d="M32 -32 L44 -44 L52 -36" stroke="#888" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        <circle cx="52" cy="-36" r="3.5" fill="#666"/>
       </g>
 
       <g transform="translate(140, 55)">

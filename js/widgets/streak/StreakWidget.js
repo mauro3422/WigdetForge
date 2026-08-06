@@ -7,11 +7,11 @@ export default class StreakWidget extends Widget {
         const streak = data.streak || 42;
         const total = data.total || 1337;
 
-        const weeks = 16;
+        const weeks = 14;
         const days = 7;
-        const cellSize = 10;
+        const cellSize = 9;
         const gap = 2;
-        const startX = 220;
+        const startX = 230;
         const startY = 50;
 
         let gridCells = '';
